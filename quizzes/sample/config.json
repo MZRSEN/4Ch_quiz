@@ -1,0 +1,8 @@
+{
+  "title": "おためし雑学クイズ",
+  "description": "10問のサンプル問題です。30問に増やすと、毎回20問がランダムに出題されます。",
+  "file": "questions.csv",
+  "questionCount": 20,
+  "shuffleQuestions": true,
+  "shuffleChoices": false
+}
