@@ -1,8 +1,8 @@
 {
-  "title": "おためし雑学クイズ",
-  "description": "10問のサンプル問題です。30問に増やすと、毎回20問がランダムに出題されます。",
+  "title": "クイズ・ちえりあ",
+  "description": "ちえりあに関する4択クイズです。20問がランダムな順番で出題されます。",
   "file": "questions.csv",
-  "questionCount": 20,
+  "questionCount": 2,
   "shuffleQuestions": true,
-  "shuffleChoices": false
+  "shuffleChoices": true
 }
